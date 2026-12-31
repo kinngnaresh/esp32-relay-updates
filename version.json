@@ -1,6 +1,6 @@
 {
- "version": 2,
- "file": "relay-v2.mpy",
- "size": 14059,
- "sha256": "517a565e90e63ff398b4a12a0e2ab48f74f2129950ab594d86897a91089e0a21"
+ "version": 3,
+ "file": "relay-v3.mpy",
+ "size": 16441,
+ "sha256": "439741df3733ad4d559ab268eed19ccc1c89adcc51e0af7f8bc75f107c077f48"
 }
